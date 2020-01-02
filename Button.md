@@ -1,4 +1,3 @@
-# Button
 Button - a class for creating buttons for the keyboard
 
 Import:
