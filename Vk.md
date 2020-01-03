@@ -84,3 +84,18 @@ def get_msg(event):
 def get_msg(event):
     print(event)
 ```
+
+## OOP style
+We figured out the usual use, but is it possible to interact with the class? Of course.
+```python
+class MyVk(Vk):
+    def __init__(self):
+        Vk.__init__(self, token="....")
+    
+    # When inheriting from Vk, methods that are also called the type of the incoming event are automatically called
+    def message_new(self, event):
+        print(event)
+
+vk = MyVk()
+vk.start_listen()
+```
