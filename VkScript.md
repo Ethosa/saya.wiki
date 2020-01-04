@@ -1,4 +1,4 @@
-You could already see on the README page that VkScript translates Python code into VKScript code.
+You could already see on the README page that VkScript translates Python code into the VKScript code.
 
 Import:
 ```python
