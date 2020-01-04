@@ -1,4 +1,4 @@
-Vk is the main class in the library. Responsible for contacting VK Api, and also provides some convenient things.
+Vk is the main class in the library. Responsible for contacting VK API, and also provides some convenient things.
 
 Import:
 ```python
@@ -23,8 +23,8 @@ vk = Vk(token="123asd456fgh789jkl0987_jhavdf")
 vk = Vk(token="my_group_token_secret!!", group_id=123123)
 ```
 
-## Calling VK Api Methods
-As mentioned above - saya provides a free call to any of the existing VK Api methods.  
+## Calling VK API Methods
+As mentioned above - saya provides a free call to any of the existing VK API methods.  
 You can read about the methods [here](https://vk.com/dev/methods)
 
 First, we can create a [wall post](https://vk.com/dev/wall.post) with the text "Hello saya-chan! ^^"
@@ -67,7 +67,7 @@ Using a loop as the beginning of listening to any event is certainly good, but h
 def get_msg(event):
     print(event)
 
-# The vk.start_listen method is needed in order to start listening to events in one thread,
+# The vk.start_listen method is needed to start listening to events in one thread,
 № but makes it more convenient for the user.
 vk.start_listen()
 ```
