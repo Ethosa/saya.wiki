@@ -23,6 +23,12 @@ vk = Vk(token="123asd456fgh789jkl0987_jhavdf")
 vk = Vk(token="my_group_token_secret!!", group_id=123123)
 ```
 
+## Debug mode
+By adding one argument to authorization, you can get information about method calls and the status of Longpoll
+```
+vk = Vk(debug=True, ...)
+```
+
 ## Calling VK API Methods
 As mentioned above - saya provides a free call to any of the existing VK API methods.  
 You can read about the methods [here](https://vk.com/dev/methods)
