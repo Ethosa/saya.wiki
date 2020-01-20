@@ -22,7 +22,7 @@ print(VkScript().translate(script))
 
 ## Now support
 - Translate variables.
-- "for" cycle (with range function or list object).
+- "for" cycle (with range function, enumerate function or list object).
 - Translate function (without arguments).
 - usage API.method(arg1=smth, arg2=123) instead of API.method({"arg1": smth, "arg2": 123}).
 - list.index(), list.append(), list.pop() etc.
