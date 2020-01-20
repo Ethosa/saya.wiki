@@ -19,6 +19,15 @@ Now we will try to translate the code.
 ```python
 print(VkScript().translate(script))
 ```
+
+## Now support
+- Translate variables.
+- "for" cycle (with range function or list object).
+- Translate function (without arguments).
+- usage API.method(arg1=smth, arg2=123) instead of API.method({"arg1": smth, "arg2": 123}).
+- list.index(), list.append(), list.pop() etc.
+- ternary operators.
+
 ## With Execute
 We have translated the code. But is it possible to run it in VK? It is possible.
 ```python
