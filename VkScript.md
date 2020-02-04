@@ -34,3 +34,16 @@ We have translated the code. But is it possible to run it in VK? It is possible.
 response = vk.execute(VkScript().translate(script))
 print(response)
 ```
+
+```python
+response = vk.pyexecute(script)
+print(response)
+```
+
+## Async
+You can also call the translate method with async.
+```python
+vks = VkScript()
+response = await vks.atranslate()
+print(response)
+```
