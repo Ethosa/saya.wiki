@@ -9,5 +9,5 @@ response = vk.uploader.message_photo(["file1.png", "file2.png"], peer_id=123)
 # format response to ["photo1_1", "photo1_2"]
 photos = Uploader.format(response, "photo")
 # send result
-vk.messages.send(attachment=",".join(photos), peer_id=123, random_id=111222)
+vk.messages.send(attachment=photos, peer_id=123, random_id=111222)
 ```
