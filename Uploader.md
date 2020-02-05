@@ -1,6 +1,6 @@
-Uploader is a class for convenient file uploads.
+The Uploader is a class for convenient file uploads.
 
-## Upload photo to message
+## Upload photo to the message
 ```python
 from saya import Uploader
 
