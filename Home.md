@@ -21,7 +21,7 @@
 
 </details>
 <details>
-<summary><a href="https://github.com/Ethosa/saya/wiki/VkScript">Uploader</a></summary>
+<summary><a href="https://github.com/Ethosa/saya/wiki/VkScript">VkScript</a></summary>
 
 -   [Basic usage](https://github.com/Ethosa/saya/wiki/VkScript#basic-usage)
 -   [Now support](https://github.com/Ethosa/saya/wiki/VkScript#now-support)
