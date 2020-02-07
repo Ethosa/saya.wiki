@@ -22,6 +22,7 @@
 </details>
 <details>
 <summary><a href="https://github.com/Ethosa/saya/wiki/Vk">Vk</a></summary>
+
 -   [Authorization](https://github.com/Ethosa/saya/wiki/Vk#authorization)
     -   [user authorization](https://github.com/Ethosa/saya/wiki/Vk#user-authorization)
     -   [group authorization](https://github.com/Ethosa/saya/wiki/Vk#group-authorization)
