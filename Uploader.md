@@ -10,6 +10,11 @@ The Uploader is a class for convenient file uploads.
 -   [document](https://github.com/Ethosa/saya/wiki/Uploader#upload-document)
 -   [document_message](https://github.com/Ethosa/saya/wiki/Uploader#upload-document-to-the-message)
 -   [message_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-photo-to-the-message)
+-   [market_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-market-photo)
+-   [market_album_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-market-album-photo)
+-   [profile_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-and-update-profile-photo)
+-   [video](https://github.com/Ethosa/saya/wiki/Uploader#upload-video)
+-   [wall_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-photo-to-the-wall)
 
 ## Import
 ```python
