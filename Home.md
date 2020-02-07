@@ -20,3 +20,12 @@
 -   [wall_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-photo-to-the-wall)
 
 </details>
+<details>
+<summary><a href="https://github.com/Ethosa/saya/wiki/VkScript">Uploader</a></summary>
+
+-   [Basic usage](https://github.com/Ethosa/saya/wiki/VkScript#basic-usage)
+-   [Now support](https://github.com/Ethosa/saya/wiki/VkScript#now-support)
+-   [Execute usage](https://github.com/Ethosa/saya/wiki/VkScript#with-execute)
+-   [Async usage](https://github.com/Ethosa/saya/wiki/VkScript#async)
+
+</details>
