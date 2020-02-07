@@ -21,6 +21,17 @@
 
 </details>
 <details>
+<summary><a href="https://github.com/Ethosa/saya/wiki/Vk">Vk</a></summary>
+-   [Authorization](https://github.com/Ethosa/saya/wiki/Vk#authorization)
+    -   [user authorization](https://github.com/Ethosa/saya/wiki/Vk#user-authorization)
+    -   [group authorization](https://github.com/Ethosa/saya/wiki/Vk#group-authorization)
+-   [Debug mode](https://github.com/Ethosa/saya/wiki/Vk#debug-mode)
+-   [API methods calling](https://github.com/Ethosa/saya/wiki/Vk#calling-vk-api-methods)
+-   [Receive real-time events](https://github.com/Ethosa/saya/wiki/Vk#receive-real-time-events)
+-   [OOP style](https://github.com/Ethosa/saya/wiki/Vk#oop-style)
+
+</details>
+<details>
 <summary><a href="https://github.com/Ethosa/saya/wiki/VkScript">VkScript</a></summary>
 
 -   [Basic usage](https://github.com/Ethosa/saya/wiki/VkScript#basic-usage)
