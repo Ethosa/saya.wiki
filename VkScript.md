@@ -1,5 +1,11 @@
 You could already see on the README page that VkScript translates Python code into the VKScript code.
 
+## Reference
+-   [Basic usage](https://github.com/Ethosa/saya/wiki/VkScript#basic-usage)
+-   [Now support](https://github.com/Ethosa/saya/wiki/VkScript#now-support)
+-   [Execute usage](https://github.com/Ethosa/saya/wiki/VkScript#with-execute)
+-   [Async usage](https://github.com/Ethosa/saya/wiki/VkScript#async)
+
 ## Basic usage
 Import:
 ```python
