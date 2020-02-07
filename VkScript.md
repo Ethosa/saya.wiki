@@ -1,5 +1,6 @@
 You could already see on the README page that VkScript translates Python code into the VKScript code.
 
+## Basic usage
 Import:
 ```python
 from saya import VkScript
