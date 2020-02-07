@@ -1,5 +1,3 @@
-<h1 align="center">Saya</h1>
-
 ## Class reference
 <details>
 <summary><a href="https://github.com/Ethosa/saya/wiki/Uploader">Uploader</a></summary>
