@@ -81,3 +81,39 @@ photos = Uploader.format(response, "photo")
 # send result
 vk.messages.send(attachment=photos, peer_id=123, random_id=111222)
 ```
+
+### Upload market photo
+```python
+response = vk.uploader.market_photo(
+    "photo.png", GROUP_ID, main_photo=None,
+    crop_x=None, crop_y=None, crop_width=None
+)
+```
+
+### Upload market album photo
+```python
+response = vk.uploader.market_album_photo("album.png", GROUP_ID)
+```
+
+### Upload and update profile photo
+```python
+response = vk.uploader.profile_photo("avatar.png", owner_id=None)
+# if owner_id is None, then owner_id - current user profile.
+```
+
+### Upload video
+```python
+response = vk.uploader.video(
+    "cat.mp4", ALBUM_ID, name="", description="", is_private=0,
+    wallpost=0, link="", group_id=0, privacy_view="", privacy_comment="",
+    no_comments=0, repeat=0, compression=0)
+)
+```
+
+### Upload photo to the wall
+```python
+response = vk.uploader.wall_photo(
+    "wall_photo.png", group_id=None,
+    user_id=None, caption=""
+)
+```
