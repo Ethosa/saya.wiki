@@ -2,6 +2,8 @@
 
 ## Class reference
 -   [Uploader](https://github.com/Ethosa/saya/wiki/Uploader)
+    -   [Import](https://github.com/Ethosa/saya/wiki/Uploader#import)
+    -   [Basic usage](https://github.com/Ethosa/saya/wiki/Uploader#basic-usage)
     -   [album_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-photo-to-the-album)
     -   [audio](https://github.com/Ethosa/saya/wiki/Uploader#upload-audio)
     -   [chat_photo](https://github.com/Ethosa/saya/wiki/Uploader#upload-and-update-conversation-photo)
